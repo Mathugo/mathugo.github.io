@@ -27,9 +27,7 @@ supervised by [Prof. Dr. Rainer Lienhart](https://scholar.google.com/citations?u
 thesis under correction, defense passed in October 2026) focuses on scalable causal discovery and 
 sequence modeling for high-cardinality discrete event data.
 
-Alongside my engineering role, I conduct independent research on two parallel directions:
-- **Foundation models for discrete event sequences** — autoregressive models that learn 
-  generative priors over complex event streams
+Alongside my engineering role, I conduct independent research on **Foundation models for discrete event sequences** using autoregressive models that learn generative priors over complex event streams.
 
 I have authored 8 publications across AAAI, NeurIPS, ICLR, ICML, filed 6 patents 
 at the German patent offices, and serve as a reviewer for machine learning conferences.
