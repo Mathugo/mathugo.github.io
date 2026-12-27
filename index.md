@@ -3,31 +3,36 @@ layout: single
 classes: wide
 author_profile: true
 title: ''
-seo_title: "Hugo Math, PhD - Research Scientist in Causal Discovery, Time Series & Foundation Models"
-seo_description: "Hugo Math is a Research Scientist and PhD candidate specializing in causal discovery, event sequence and time series modeling, foundation models, and agentic AI. Senior Agentic AI Engineer at BMW Group. Published at AAAI, NeurIPS, ICLR, and ICML."
-excerpt: "Senior Agentic AI Engineer @ BMW Group · PhD candidate (thesis under correction, defense passed)"
+seo_title: "Hugo Math, PhD Candidate - Research Scientist in Causal Discovery, Time Series & Foundation Models"
+seo_description: "Hugo Math is a Research Scientist and PhD candidate specializing in causal discovery, event sequence and time series modeling, foundation models, and agentic AI.  Agentic AI Engineer at BMW Group. Published at AAAI, NeurIPS, ICLR, and ICML. Reviewer at Neurips, ICML (gold), ICLR"
+excerpt: "Agentic AI Engineer @ BMW Group · PhD candidate (thesis under correction, defense passed)"
 ---
 
-# Hugo Math, PhD
+# Hugo Math
 
-**Senior Agentic AI Engineer @ BMW Group · PhD candidate**
+**Agentic AI Engineer @ BMW Group · PhD candidate**
 
+**Causal Discovery · Event Sequence Modeling · Foundation Models · Agentic AI**
 ---
 
 ## Research
 
 🔬 I am a researcher and engineer at the intersection of **causal machine learning**, 
-**foundation models**, and **agentic AI systems**. I currently work as a Senior Agentic 
+**foundation models**, and **agentic AI systems**. I currently work as an Agentic 
 AI Engineer at [BMW Group](https://www.bmwgroup.com/en.html) (Munich), where I design and 
-deploy large-scale multi-agent systems for predictive maintenance and supplier intelligence.
+deploy large-scale multi-agent systems for the procurement department.
 
 My PhD ([University of Augsburg](https://www.uni-augsburg.de/en/fakultaet/fai/informatik/prof/mmc/), 
 supervised by [Prof. Dr. Rainer Lienhart](https://scholar.google.com/citations?user=eKQPhGgAAAAJ&hl=fr), 
-defended my PhD thesis in October 2026) focuses on scalable causal discovery and 
-sequence modeling in high-dimensional discrete event data.
+thesis under correction, defense passed in October 2026) focuses on scalable causal discovery and 
+sequence modeling for high-cardinality discrete event data.
+
+Alongside my engineering role, I conduct independent research on two parallel directions:
+- **Foundation models for discrete event sequences** — autoregressive models that learn 
+  generative priors over complex event streams
 
 I have authored 8 publications across AAAI, NeurIPS, ICLR, ICML, filed 6 patents 
-at the German patent offices, and serve as a reviewer at NeurIPS and ICML 2026.
+at the German patent offices, and serve as a reviewer for machine learning conferences.
 
 ⭐️ **Open Source:**
 
@@ -44,9 +49,8 @@ via neural autoregressive density estimation.
 - Causal Discovery from Observational Data
 - Discrete Event Sequence Modeling
 - Foundation Models
-- Causal Foundation Models / In-Context Causal Discovery
 - Multi-Agent Agentic Systems
-- Predictive Maintenance & Industrial AI
+- Industrial AI
 - Scalable GPU-Parallelized Graph Learning
 
 ---
